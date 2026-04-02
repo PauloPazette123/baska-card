@@ -1,0 +1,91 @@
+.card {
+  width: 280px;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+  background: white;
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-imagem {
+  width: 100%;
+  height: 200px;
+  overflow: hidden;
+}
+
+.card-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.card-conteudo {
+  padding: 15px;
+}
+
+.card-nome {
+  text-align: center;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.card-atributos {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.atributo {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px 0;
+  border-bottom: 1px dashed #eee;
+}
+
+.atributo-nome {
+  color: #666;
+}
+
+.atributo-valor {
+  font-weight: bold;
+  color: #2c3e50;
+}
+
+.card-raridade {
+  text-align: center;
+  padding: 8px;
+  border-radius: 20px;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.card-lendario {
+  border: 2px solid gold;
+}
+
+.card-raro {
+  border: 2px solid #6c5ce7;
+}
+
+.card-comum {
+  border: 2px solid #95a5a6;
+}
+
+.raridade-lendário {
+  background: gold;
+  color: #333;
+}
+
+.raridade-raro {
+  background: #6c5ce7;
+  color: white;
+}
+
+.raridade-comum {
+  background: #95a5a6;
+  color: white;
+}
